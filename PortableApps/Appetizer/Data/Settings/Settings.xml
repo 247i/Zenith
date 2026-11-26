@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <Settings version="1.0">
-    <Setting name="AlwaysOnTop">0</Setting>
+    <Setting name="AlwaysOnTop">1</Setting>
     <Setting name="AutoHideApplication">0</Setting>
     <Setting name="CloseAppsOnEject">0</Setting>
     <Setting name="DocumentsPath">$(Drive)/ஆவணங்கள்</Setting>
@@ -13,8 +13,8 @@
     <Setting name="Locale">ta</Setting>
     <Setting name="MinimizeOnClose">1</Setting>
     <Setting name="MusicPath">$(Drive)/இசை</Setting>
-    <Setting name="NextUpdateCheckTime">2026-11-13 16:08:45</Setting>
-    <Setting name="OptionPanelOpen">0</Setting>
+    <Setting name="NextUpdateCheckTime">2026-11-20 18:01:51</Setting>
+    <Setting name="OptionPanelOpen">1</Setting>
     <Setting name="PicturesPath">$(Drive)/படங்கள்</Setting>
     <Setting name="PortableAppsPath">$(Drive)/Apps</Setting>
     <Setting name="Rotated">0</Setting>
@@ -27,5 +27,5 @@
     <Setting name="TrayIcon">1</Setting>
     <Setting name="UniqueApplicationInstance">1</Setting>
     <Setting name="VideosPath">$(Drive)/பிடித்தவை</Setting>
-    <Setting name="WindowTransparency">235</Setting>
+    <Setting name="WindowTransparency">255</Setting>
 </Settings>
